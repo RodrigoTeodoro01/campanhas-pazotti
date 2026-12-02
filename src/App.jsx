@@ -81,6 +81,7 @@ const MONTHS = [
   { name: 'SETEMBRO', gid: '32212421' },
   { name: 'OUTUBRO', gid: '1825085208' },
   { name: 'NOVEMBRO', gid: '284298351' },
+  { name: 'DEZEMBRO', gid: '770332347' },
 ];
 
 const ANALYSTS = [
